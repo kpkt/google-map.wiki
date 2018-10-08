@@ -1,2 +1,2 @@
 Welcome to the google-map wiki!
-* Example 1 : Static Multiple Marker [[LINK](https://codepen.io/mzm-dev/full/ZqBRdQ/)][[SOURCE](https://github.com/kpkt/google-map/blob/master/static_multiple_makers.html)]
+* Example 1 : Static Multiple Marker [[SOURCE](https://github.com/kpkt/google-map/blob/master/static_multiple_makers.html)][[PREVIEW](https://codepen.io/mzm-dev/full/ZqBRdQ/)]
